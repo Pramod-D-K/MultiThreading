@@ -8,7 +8,7 @@ class MyThread2 implements Runnable{
            } catch (InterruptedException e) {
                throw new RuntimeException(e);
            }
-           System.out.println("MyThread 2 is running  "+i);
+           System.out.println("MyThread RunnableInterface is running  "+i);
            Thread.yield();
            try {
                Thread.sleep(2000);
@@ -16,7 +16,6 @@ class MyThread2 implements Runnable{
                throw new RuntimeException(e);
            }
        }
-
     }
 }
 class MyThread extends Thread{
@@ -25,14 +24,14 @@ class MyThread extends Thread{
 
         for (int i=0;i<5;i++){
             try {
-                Thread.sleep(2000);
+                Thread.sleep(1000);
             } catch (InterruptedException e) {
                 throw new RuntimeException(e);
             }
-            System.out.println("MyThread is running  "+i);
+            System.out.println("MyThread ThreadClass is running  "+i);
             Thread.yield();
             try {
-                Thread.sleep(2000);
+                Thread.sleep(1000);
             } catch (InterruptedException e) {
                 throw new RuntimeException(e);
             }
